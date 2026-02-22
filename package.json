@@ -1,0 +1,15 @@
+{
+  "name": "hytale-query-api",
+  "version": "1.0.0",
+  "description": "Microservice for querying Hytale servers",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@hytaleone/query": "^1.0.1",
+    "express": "^4.18.2",
+    "minecraft-server-util": "^5.4.4"
+  }
+}
